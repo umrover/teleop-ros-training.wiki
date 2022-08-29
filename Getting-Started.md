@@ -1,5 +1,5 @@
 # What is this?
-This is a teleop starter project to get new and returning member familiar with the new ecosystem that we will be using to both run the GUI and publish/subscrive to topics in our new ROS ecosystem.
+This is a teleop starter project to get new and returning members familiar with the new ecosystem that we will be using to both run the GUI and publish/subscrive to topics in our new ROS ecosystem.
 # What will the project involve?
 This project will involve the creation of a drive control test bench, in which you will create an override for the joystick that we use to control the rover, display the input joystick values on the GUI, send these joystick values to a backend node where they will be mathematically converted to drivetrain values, then display these drivetrain values back on the GUI.
 # How do I get started?
